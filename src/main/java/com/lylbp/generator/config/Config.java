@@ -13,32 +13,32 @@ public class Config {
     /**
      * controller,service,mapper,serviceImpl输出路径
      */
-    public static final String OUT_OUT_DIR = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\java\\";
+    public static final String OUT_OUT_DIR = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam\\src\\main\\java\\";
 
     /**
      * xml文件输出路径
      */
-    public static final String XML_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\resources\\mapper";
+    public static final String XML_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam\\src\\main\\resources\\mapper";
 
     /**
      * dto输出路径
      */
-    public static final String DTO_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\java\\com\\hatzi\\ai\\dto";
+    public static final String DTO_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam-api\\src\\main\\java\\com\\hatzi\\iam\\api\\dto\\tenant\\orgtype";
 
     /**
      * form输出路径
      */
-    public static final String FORM_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\java\\com\\hatzi\\ai\\form";
+    public static final String FORM_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam-api\\src\\main\\java\\com\\hatzi\\iam\\api\\form\\tenant\\orgtype";
 
     /**
      * vo输出路径
      */
-    public static final String VO_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\java\\com\\hatzi\\ai\\vo";
+    public static final String VO_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam-api\\src\\main\\java\\com\\hatzi\\iam\\api\\vo\\tenant\\orgtype";
 
     /**
      * convert输出路径
      */
-    public static final String CONVERT_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-service\\hatzi-ai-demo\\src\\main\\java\\com\\hatzi\\ai\\convert";
+    public static final String CONVERT_PATH = "E:\\code\\java\\lylbp\\Hatzi-Cloud\\hatzi-iam-api\\src\\main\\java\\com\\hatzi\\iam\\api\\convert";
 
     /////////////////////////////////////////////包名相关///////////////////////////////////////////////////////////
     public static final String BASE_PACK = "com.hatzi";
@@ -49,49 +49,49 @@ public class Config {
     /**
      * controller包名
      */
-    public static final String PACKAGE_NAME_CONTROLLER = "com.hatzi.ai.controller";
+    public static final String PACKAGE_NAME_CONTROLLER = "com.hatzi.iam.controller.op";
 
     /**
      * 包名：entity
      */
-    public static final String PACKAGE_NAME_ENTITY = "com.hatzi.ai.entity";
+    public static final String PACKAGE_NAME_ENTITY = "com.hatzi.iam.api.entity";
 
 
     /**
      * 包名：mapper
      */
-    public static final String PACKAGE_NAME_MAPPER = "com.hatzi.ai.mapper";
+    public static final String PACKAGE_NAME_MAPPER = "com.hatzi.iam.mapper";
 
     /**
      * 包名：service
      */
-    public static final String PACKAGE_NAME_SERVICE = "com.hatzi.ai.service";
+    public static final String PACKAGE_NAME_SERVICE = "com.hatzi.iam.service";
 
     /**
      * 包名：service.impl
      */
-    public static final String PACKAGE_NAME_SERVICE_IMPL = "com.hatzi.ai.service.impl";
+    public static final String PACKAGE_NAME_SERVICE_IMPL = "com.hatzi.iam.service.impl";
 
     /**
      * 包名：dto
      */
-    public static final String PACKAGE_NAME_DTO = "com.hatzi.ai.dto";
+    public static final String PACKAGE_NAME_DTO = "com.hatzi.iam.api.dto.tenant.orgtype";
 
     /**
      * 包名：form
      */
 
-    public static final String PACKAGE_NAME_FORM = "com.hatzi.ai.form";
+    public static final String PACKAGE_NAME_FORM = "com.hatzi.iam.api.form.tenant.orgtype";
 
     /**
      * 包名：vo
      */
-    public static final String PACKAGE_NAME_VO = "com.hatzi.ai.vo";
+    public static final String PACKAGE_NAME_VO = "com.hatzi.iam.api.vo.tenant.orgtype";
 
     /**
      * 包名：convert
      */
-    public static final String PACKAGE_NAME_CONVERT = "com.hatzi.ai.convert";
+    public static final String PACKAGE_NAME_CONVERT = "com.hatzi.iam.api.convert";
 
     /////////////////////////////////////////////模版文件配置///////////////////////////////////////////////////////////
     /**
